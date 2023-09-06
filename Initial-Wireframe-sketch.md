@@ -18,3 +18,10 @@ Here we list any items removed due to space restrictions and why they were ("not
 Building background pics
  We have a Millikin introduction video for that
 ![processed-188D98D4-E576-4A10-AAAC-CF3580F7F581-0A5C0074-5AB8-4180-BBE9-FF0329BC36BC](https://github.com/DoranSanders/SystemAnalysisProject/assets/143235439/071e0e12-bd00-46db-9a2f-3371b3ba9cd8)
+
+The 'person' class is included so anyone can have access to this webpage  and so they have the choice to become a student
+
+The "student' class is included so once someone from the 'person' class applies they can then have access to decide which majors and classes to sign up for, lunch plans, loans, and things of that nature.
+
+The "employee" class is for the people to run and keep the website up and working.
+
