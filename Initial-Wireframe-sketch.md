@@ -25,3 +25,6 @@ The "student' class is included so once someone from the 'person' class applies 
 
 The "employee" class is for the people to run and keep the website up and working.
 
+"How does this part of OODA, breaking down a project into needed objects and functions, help with planning? When might it not be the planning method & why?" 
+
+This part of OODA helps us with planning by giving us a visualization of what we need to create for this project to work. It might not be the planning method for long-term usage because the OODA method is better for quick decision-making.
