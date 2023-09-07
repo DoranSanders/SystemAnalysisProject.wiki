@@ -1,5 +1,5 @@
 ###  This is an example of a design artifact for wireframes, class diagrams, and to be used for other artifacts.
-![processed-8DAC70FA-86E4-4596-B463-FACFF7A861C6-D0F0C1C8-300B-475C-BBD1-CDE0CCBBCCED](https://github.com/DoranSanders/SystemAnalysisProject/assets/143235439/5423f938-15d4-49db-bb5d-5600d565ca94)
+![97pic](https://github.com/DoranSanders/SystemAnalysisProject/assets/143235439/1da4fd9d-5b57-4b7e-b5a5-f6048c79bb51)
 List of essential functions
 
 1.) Millikin introduction video to give new people a taste of the Millikin lifestyle
