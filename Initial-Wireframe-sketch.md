@@ -2,21 +2,23 @@
 ![97pic](https://github.com/DoranSanders/SystemAnalysisProject/assets/143235439/1da4fd9d-5b57-4b7e-b5a5-f6048c79bb51)
 List of essential functions
 
-1.) Millikin introduction video to give new people a taste of the Millikin lifestyle
-2.) "Connect". This drop-down bar will include the "Apply Now" function also, all the sports and clubs the school has to offer.
-3.) "Academics". This will have to do with all the majors and minors a student can take. will also showcase the "8-semester plan" for said 
-major/minor.
+1.) We kept the search bar
+2.) We kept all the drop-down menus
+3.) We go the "apply now" function
+4.) We have the search bar function in case the user wants to find something specific.
+5.) In the first pic we show that the highlighted orange part was clicked to make the drop-down menu vertical to the left
 
- Changes made to convert functions
+Changes made to convert functions
 
-I don't necessarily know how to create drop-down menus for the mobile app so my issue is I have multiple drop-down menus that could take up a lot of storage. Inserting the video may be a problem because I want it to be a high-definition resolution video or else it would be a crummy representation of our school. Other than that the only this else I can think of would be keeping the same Millikin art style of the mobile app because it showcases our buildings but those won't be able to fit on the mobile version.
+I don't necessarily know how to create drop-down menus for the mobile app so my issue is I have multiple drop-down menus that could take up a lot of storage. Inserting the map pic may be a problem because I want it to be a high-definition resolution pic or else it would be a crummy representation of our school. Other than that the only this else I can think of would be keeping the same Millikin art style of the mobile app because it showcases our buildings but those won't be able to fit on the mobile version.
 
-Here we list any items removed due to space restrictions and why they were ("not an essential function")
+Pages with Items added or removed
 
 3 of the 5 "apply now" buttons
- Due to the small screen size, we only kept the essentials so it doesn't seem like we're just shouting at people
+ -Due to the small screen size, we only kept the essentials so it doesn't seem like we're just shouting at people
 Building background pics
- We have a Millikin introduction video for that
+ -We have a Millikin map for that
+ -The pics could take up storage and memory
 ![processed-188D98D4-E576-4A10-AAAC-CF3580F7F581-0A5C0074-5AB8-4180-BBE9-FF0329BC36BC](https://github.com/DoranSanders/SystemAnalysisProject/assets/143235439/071e0e12-bd00-46db-9a2f-3371b3ba9cd8)
 
 The 'person' class is included so anyone can have access to this webpage  and so they have the choice to become a student
